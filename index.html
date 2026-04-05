@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Casa di Ale - Pisana | Ristorante Romano</title>
+    <meta name="description" content="A Casa di Ale - Pisana. Cucina romana autentica, pizza al forno a legna, fettuccine fatte a mano. Via della Pisana 325, Roma.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">A Casa di Ale</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#chi-siamo" data-it="Chi Siamo" data-en="About Us">Chi Siamo</a></li>
+                <li><a href="#menu" data-it="Menu" data-en="Menu">Menu</a></li>
+                <li><a href="#galleria" data-it="Galleria" data-en="Gallery">Galleria</a></li>
+                <li><a href="#contatti" data-it="Contatti" data-en="Contact">Contatti</a></li>
+                <li>
+                    <button id="lang-toggle" class="lang-btn" aria-label="Switch language">
+                        <span class="lang-flag">🇬🇧</span> EN
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-it="Ristorante Romano" data-en="Roman Restaurant">Ristorante Romano</p>
+            <h1 class="hero-title">A Casa di Ale</h1>
+            <p class="hero-location">— Pisana —</p>
+            <p class="hero-tagline" data-it="Cucina romana autentica, pizza al forno a legna e fettuccine fatte a mano" data-en="Authentic Roman cuisine, wood-fired pizza and handmade fettuccine">Cucina romana autentica, pizza al forno a legna e fettuccine fatte a mano</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary" data-it="Scopri il Menu" data-en="Explore the Menu">Scopri il Menu</a>
+                <a href="#contatti" class="btn btn-outline" data-it="Prenota un Tavolo" data-en="Book a Table">Prenota un Tavolo</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span data-it="Scorri" data-en="Scroll">Scorri</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="chi-siamo" class="section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle" data-it="La Nostra Storia" data-en="Our Story">La Nostra Storia</p>
+                <h2 class="section-title" data-it="Benvenuti a Casa" data-en="Welcome Home">Benvenuti a Casa</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-it="A Casa di Ale non è solo un ristorante — è un'esperienza. Situato nel cuore del quartiere Pisana a Roma, il nostro locale unisce la tradizione della cucina romana con la passione per gli ingredienti freschi e genuini." data-en="A Casa di Ale is not just a restaurant — it's an experience. Located in the heart of Rome's Pisana neighborhood, our place combines the tradition of Roman cuisine with a passion for fresh, genuine ingredients.">A Casa di Ale non è solo un ristorante — è un'esperienza. Situato nel cuore del quartiere Pisana a Roma, il nostro locale unisce la tradizione della cucina romana con la passione per gli ingredienti freschi e genuini.</p>
+                    <p data-it="Dal nostro forno a legna escono pizze croccanti e profumate, mentre in cucina le nostre fettuccine vengono preparate a mano ogni giorno. Qui ogni piatto racconta una storia di famiglia, di territorio e di amore per la buona tavola." data-en="From our wood-fired oven come crispy, aromatic pizzas, while in the kitchen our fettuccine are handmade fresh every day. Here, every dish tells a story of family, tradition and love for good food.">Dal nostro forno a legna escono pizze croccanti e profumate, mentre in cucina le nostre fettuccine vengono preparate a mano ogni giorno. Qui ogni piatto racconta una storia di famiglia, di territorio e di amore per la buona tavola.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <div class="feature-icon">🔥</div>
+                        <div>
+                            <h3 data-it="Forno a Legna" data-en="Wood-Fired Oven">Forno a Legna</h3>
+                            <p data-it="Pizza cotta nel forno a legna tradizionale" data-en="Pizza baked in a traditional wood-fired oven">Pizza cotta nel forno a legna tradizionale</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🍝</div>
+                        <div>
+                            <h3 data-it="Pasta Fatta a Mano" data-en="Handmade Pasta">Pasta Fatta a Mano</h3>
+                            <p data-it="Fettuccine fresche preparate ogni giorno" data-en="Fresh fettuccine prepared daily">Fettuccine fresche preparate ogni giorno</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🌿</div>
+                        <div>
+                            <h3 data-it="Ingredienti Freschi" data-en="Fresh Ingredients">Ingredienti Freschi</h3>
+                            <p data-it="Prodotti locali e di stagione" data-en="Local and seasonal produce">Prodotti locali e di stagione</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                        <div>
+                            <h3 data-it="Atmosfera Familiare" data-en="Family Atmosphere">Atmosfera Familiare</h3>
+                            <p data-it="Perfetto per gruppi, famiglie e cene tra amici" data-en="Perfect for groups, families and dinners with friends">Perfetto per gruppi, famiglie e cene tra amici</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Rating Banner -->
+            <div class="rating-banner">
+                <div class="rating-item">
+                    <span class="rating-number">9.0</span>
+                    <span class="rating-label">/10 TheFork</span>
+                </div>
+                <div class="rating-divider"></div>
+                <div class="rating-item">
+                    <span class="rating-number">1900+</span>
+                    <span class="rating-label" data-it="Recensioni" data-en="Reviews">Recensioni</span>
+                </div>
+                <div class="rating-divider"></div>
+                <div class="rating-item">
+                    <span class="rating-number">~€20</span>
+                    <span class="rating-label" data-it="Prezzo Medio" data-en="Average Price">Prezzo Medio</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle" data-it="I Nostri Piatti" data-en="Our Dishes">I Nostri Piatti</p>
+                <h2 class="section-title" data-it="Il Menu" data-en="The Menu">Il Menu</h2>
+            </div>
+
+            <!-- Menu Category Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="antipasti" data-it="Antipasti" data-en="Starters">Antipasti</button>
+                <button class="menu-tab" data-category="fritti" data-it="Fritti" data-en="Fried">Fritti</button>
+                <button class="menu-tab" data-category="pasta" data-it="Pasta" data-en="Pasta">Pasta</button>
+                <button class="menu-tab" data-category="pizza" data-it="Pizza" data-en="Pizza">Pizza</button>
+                <button class="menu-tab" data-category="griglia" data-it="Griglia" data-en="Grill">Griglia</button>
+                <button class="menu-tab" data-category="panini" data-it="Panini" data-en="Sandwiches">Panini</button>
+                <button class="menu-tab" data-category="dolci" data-it="Dolci" data-en="Desserts">Dolci</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-content">
+
+                <!-- Antipasti -->
+                <div class="menu-category active" id="cat-antipasti">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bruschetta Pomodoro e Rughetta</h3>
+                                <span class="menu-price">€2.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bruschetta Burrata e Alici</h3>
+                                <span class="menu-price">€4.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bruschetta Salmone e Rucola</h3>
+                                <span class="menu-price">€4.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Full Misto Bruschette x2</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Contadina</h3>
+                                <span class="menu-price">€10.96</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Caciottaro</h3>
+                                <span class="menu-price">€10.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Gran Pizzicarolo x2/3</h3>
+                                <span class="menu-price">€17.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bresaola Rucola e Grana</h3>
+                                <span class="menu-price">€11.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Caprese</h3>
+                                <span class="menu-price">€10.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Parmigianina con Bufala</h3>
+                                <span class="menu-price">€9.90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fritti -->
+                <div class="menu-category" id="cat-fritti">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Suppli al Telefono</h3>
+                                <span class="menu-price">€2.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Suppli Gricia</h3>
+                                <span class="menu-price">€2.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>'N Par de Crocchette</h3>
+                                <span class="menu-price">€3.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Fiore de Zucca Fresco</h3>
+                                <span class="menu-price">€3.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Zucchine a Fiammifero</h3>
+                                <span class="menu-price">€4.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Er Vero Filetto de Baccala</h3>
+                                <span class="menu-price">€4.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Carciofo a'a Giudia</h3>
+                                <span class="menu-price">€6.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Gran Fritto Mano x2</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-category" id="cat-pasta">
+                    <p class="menu-note" data-it="Fettuccine fatte a mano ogni giorno" data-en="Fettuccine handmade fresh every day">Fettuccine fatte a mano ogni giorno</p>
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>A Famosa Cacio e Pepe</h3>
+                                <span class="menu-price">€10.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>A'a Carbonara</h3>
+                                <span class="menu-price">€11.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>All'Amatriciana</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>A Meno cor Guanciale</h3>
+                                <span class="menu-price">€11.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Cor Ragu</h3>
+                                <span class="menu-price">€11.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Cor Ragu de Cinghiale</h3>
+                                <span class="menu-price">€13.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Co'li Porcini</h3>
+                                <span class="menu-price">€13.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Puttanesca co' Burrata</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Cor Pesto Fatto da Noantri</h3>
+                                <span class="menu-price">€11.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Arrabbiate</h3>
+                                <span class="menu-price">€10.90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="menu-category" id="cat-pizza">
+                    <div class="menu-subcategory">
+                        <h3 class="menu-subcategory-title" data-it="Pizze Rosse" data-en="Red Pizzas">Pizze Rosse</h3>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Marinara</h3>
+                                    <span class="menu-price">€5.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Margherita</h3>
+                                    <span class="menu-price">€6.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Diavola</h3>
+                                    <span class="menu-price">€8.50</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Capricciosa</h3>
+                                    <span class="menu-price">€9.00</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Amatriciana</h3>
+                                    <span class="menu-price">€8.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Funghi e Sarsiccia</h3>
+                                    <span class="menu-price">€8.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Rucola e Pachino</h3>
+                                    <span class="menu-price">€7.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Vegetariana</h3>
+                                    <span class="menu-price">€8.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-subcategory">
+                        <h3 class="menu-subcategory-title" data-it="Pizze Bianche" data-en="White Pizzas">Pizze Bianche</h3>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Carbonara</h3>
+                                    <span class="menu-price">€8.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Quattro Formaggi</h3>
+                                    <span class="menu-price">€8.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Zucchine, Provola e Speck</h3>
+                                    <span class="menu-price">€9.90</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-subcategory">
+                        <h3 class="menu-subcategory-title" data-it="So' Speciali" data-en="Specials">So' Speciali</h3>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Burrata e Mortadella</h3>
+                                    <span class="menu-price">€10.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Parmiggiana</h3>
+                                    <span class="menu-price">€9.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Salmone</h3>
+                                    <span class="menu-price">€11.90</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Griglia -->
+                <div class="menu-category" id="cat-griglia">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bistecca de Manzo</h3>
+                                <span class="menu-price">€22.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Tajata de Manzo</h3>
+                                <span class="menu-price">€23.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Filetto de Manzo</h3>
+                                <span class="menu-price">€24.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bistecca de Black Angus</h3>
+                                <span class="menu-price">€26.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Grigliata Mista x2</h3>
+                                <span class="menu-price">€33.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Cotoletta Mpanata</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Arrosticini co'e Patate</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Bistecca de Pollo</h3>
+                                <span class="menu-price">€12.90</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panini -->
+                <div class="menu-category" id="cat-panini">
+                    <div class="menu-subcategory">
+                        <h3 class="menu-subcategory-title" data-it="Er Paninaro" data-en="Burgers">Er Paninaro</h3>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Er Classico</h3>
+                                    <span class="menu-price">€10.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>'Ammericano</h3>
+                                    <span class="menu-price">€11.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>'Ammericano a Roma</h3>
+                                    <span class="menu-price">€12.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Er Vegano</h3>
+                                    <span class="menu-price">€9.90</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-subcategory">
+                        <h3 class="menu-subcategory-title">Fornarine</h3>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Mortazza</h3>
+                                    <span class="menu-price">€8.50</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Bufala e Prosciutto</h3>
+                                    <span class="menu-price">€9.90</span>
+                                </div>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-header">
+                                    <h3>Verdure</h3>
+                                    <span class="menu-price">€8.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dolci -->
+                <div class="menu-category" id="cat-dolci">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Tiramisu Classico</h3>
+                                <span class="menu-price">€4.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Panna Cotta</h3>
+                                <span class="menu-price">€4.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Cheesecake</h3>
+                                <span class="menu-price">€5.00</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Tortino al Cioccolato</h3>
+                                <span class="menu-price">€5.00</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Zoccolette co'a Nutella</h3>
+                                <span class="menu-price">€7.50</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h3>Gelato Artigianale</h3>
+                                <span class="menu-price">€6.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galleria" class="section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle" data-it="Le Nostre Foto" data-en="Our Photos">Le Nostre Foto</p>
+                <h2 class="section-title" data-it="Galleria" data-en="Gallery">Galleria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-wide">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #8B4513, #D2691E);">
+                        <span data-it="Fettuccine alla Carbonara" data-en="Carbonara Fettuccine">Fettuccine alla Carbonara</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #CD853F, #DEB887);">
+                        <span data-it="Pizza al Forno a Legna" data-en="Wood-Fired Pizza">Pizza al Forno a Legna</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #A0522D, #BC8F8F);">
+                        <span data-it="Il Nostro Forno" data-en="Our Oven">Il Nostro Forno</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #6B4226, #8B6914);">
+                        <span data-it="Fritti della Casa" data-en="House Fried Specialties">Fritti della Casa</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4A3728, #7B5B3A);">
+                        <span data-it="La Sala Interna" data-en="Indoor Dining Room">La Sala Interna</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #8B7355, #C4A882);">
+                        <span data-it="La Veranda Esterna" data-en="Outdoor Veranda">La Veranda Esterna</span>
+                    </div>
+                </div>
+            </div>
+            <p class="gallery-note" data-it="Le foto verranno aggiunte prossimamente" data-en="Photos coming soon">Le foto verranno aggiunte prossimamente</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contatti" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle" data-it="Vieni a Trovarci" data-en="Come Visit Us">Vieni a Trovarci</p>
+                <h2 class="section-title" data-it="Contatti" data-en="Contact">Contatti</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3 data-it="Indirizzo" data-en="Address">Indirizzo</h3>
+                            <p>Via della Pisana, 325<br>00166 Roma RM</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h3 data-it="Orari" data-en="Hours">Orari</h3>
+                            <p data-it="Tutti i giorni: 19:00 - 00:00" data-en="Daily: 7:00 PM - 12:00 AM">Tutti i giorni: 19:00 - 00:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">💳</div>
+                        <div>
+                            <h3 data-it="Pagamenti" data-en="Payments">Pagamenti</h3>
+                            <p>Visa, Mastercard, Bancomat</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">♿</div>
+                        <div>
+                            <h3 data-it="Accessibilita" data-en="Accessibility">Accessibilita</h3>
+                            <p data-it="Accesso disabili disponibile • Wi-Fi gratuito" data-en="Wheelchair accessible • Free Wi-Fi">Accesso disabili disponibile • Wi-Fi gratuito</p>
+                        </div>
+                    </div>
+                    <div class="contact-links">
+                        <a href="https://www.instagram.com/_acasadialepisanapreneste/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            Instagram
+                        </a>
+                        <a href="https://www.thefork.it/ristorante/a-casa-di-ale-pisana-r524429" target="_blank" rel="noopener" class="social-link" aria-label="TheFork">
+                            🍴 TheFork
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.5!2d12.410689!3d41.8738887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1325f57bdd36dafd%3A0x28971e8e81665b7e!2sA%20Casa%20di%20Ale%20-%20Pisana!5e0!3m2!1sit!2sit!4v1"
+                        width="100%"
+                        height="100%"
+                        style="border:0; border-radius: 16px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="A Casa di Ale - Pisana location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">A Casa di Ale — Pisana</div>
+                <p class="footer-address">Via della Pisana, 325 — 00166 Roma</p>
+                <p class="footer-copy">&copy; 2026 A Casa di Ale - Pisana. <span data-it="Tutti i diritti riservati." data-en="All rights reserved.">Tutti i diritti riservati.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
