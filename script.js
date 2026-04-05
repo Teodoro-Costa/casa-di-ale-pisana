@@ -1,94 +1,132 @@
-// ===== Navbar Scroll Effect =====
-const navbar = document.getElementById('navbar');
-
+// ===== Navbar scroll =====
+const header = document.getElementById('header');
 window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 50);
+    header.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+// ===== Mobile menu =====
+const hamburger = document.querySelector('.nav-hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+
+hamburger.addEventListener('click', () => {
+    const open = hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+    document.body.style.overflow = open ? 'hidden' : '';
 });
 
-// ===== Mobile Menu Toggle =====
-const navToggle = document.querySelector('.nav-toggle');
-const navLinks = document.querySelector('.nav-links');
-
-navToggle.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', isOpen);
-});
-
-// Close mobile menu on link click
-navLinks.querySelectorAll('a').forEach(link => {
+mobileMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        navToggle.setAttribute('aria-expanded', 'false');
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
     });
 });
 
-// ===== Menu Tabs =====
-const menuTabs = document.querySelectorAll('.menu-tab');
-const menuCategories = document.querySelectorAll('.menu-category');
+// ===== Menu tabs =====
+const tabs = document.querySelectorAll('.menu-tab');
+const panels = document.querySelectorAll('.menu-panel');
+const indicator = document.querySelector('.menu-indicator');
+const menuNav = document.querySelector('.menu-nav');
 
-menuTabs.forEach(tab => {
+function moveIndicator(tab) {
+    const navRect = menuNav.getBoundingClientRect();
+    const tabRect = tab.getBoundingClientRect();
+    indicator.style.left = (tabRect.left - navRect.left + 16) + 'px';
+    indicator.style.width = (tabRect.width - 32) + 'px';
+}
+
+// Set initial position
+moveIndicator(document.querySelector('.menu-tab.active'));
+window.addEventListener('resize', () => {
+    moveIndicator(document.querySelector('.menu-tab.active'));
+});
+
+tabs.forEach(tab => {
     tab.addEventListener('click', () => {
-        menuTabs.forEach(t => t.classList.remove('active'));
-        menuCategories.forEach(c => c.classList.remove('active'));
-
+        tabs.forEach(t => t.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
         tab.classList.add('active');
-        const category = tab.getAttribute('data-category');
-        document.getElementById(`cat-${category}`).classList.add('active');
+        document.getElementById('panel-' + tab.dataset.cat).classList.add('active');
+        moveIndicator(tab);
     });
 });
 
-// ===== Language Toggle =====
-let currentLang = 'it';
-const langToggle = document.getElementById('lang-toggle');
+// ===== Language toggle =====
+let lang = 'it';
 
-langToggle.addEventListener('click', () => {
-    currentLang = currentLang === 'it' ? 'en' : 'it';
-
-    // Update toggle button
-    if (currentLang === 'en') {
-        langToggle.innerHTML = '<span class="lang-flag">🇮🇹</span> IT';
-    } else {
-        langToggle.innerHTML = '<span class="lang-flag">🇬🇧</span> EN';
-    }
-
-    // Update html lang attribute
-    document.documentElement.lang = currentLang;
-
-    // Update all translatable elements
+function switchLang() {
+    lang = lang === 'it' ? 'en' : 'it';
+    document.documentElement.lang = lang;
     document.querySelectorAll('[data-it][data-en]').forEach(el => {
-        el.textContent = el.getAttribute(`data-${currentLang}`);
+        el.textContent = el.getAttribute('data-' + lang);
     });
-});
+    document.querySelectorAll('#lang-toggle, #lang-toggle-mobile').forEach(btn => {
+        btn.textContent = lang === 'it' ? 'EN' : 'IT';
+    });
+}
 
-// ===== Smooth Scroll for anchor links =====
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', (e) => {
+document.getElementById('lang-toggle').addEventListener('click', switchLang);
+document.getElementById('lang-toggle-mobile').addEventListener('click', switchLang);
+
+// ===== Smooth scroll =====
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
         e.preventDefault();
-        const target = document.querySelector(anchor.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({ behavior: 'smooth' });
-        }
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
     });
 });
 
-// ===== Intersection Observer for fade-in animations =====
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
+// ===== Scroll reveal =====
+const revealEls = document.querySelectorAll('.about-left, .about-right, .dove-info, .dove-map, .menu-header');
 
-const observer = new IntersectionObserver((entries) => {
+const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.style.opacity = '1';
             entry.target.style.transform = 'translateY(0)';
+            revealObserver.unobserve(entry.target);
         }
     });
-}, observerOptions);
+}, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
 
-document.querySelectorAll('.feature, .contact-card, .menu-item, .gallery-item, .rating-banner').forEach(el => {
+revealEls.forEach((el, i) => {
     el.style.opacity = '0';
-    el.style.transform = 'translateY(20px)';
-    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(el);
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = `opacity 0.7s ${i * 0.1}s cubic-bezier(0.22,1,0.36,1), transform 0.7s ${i * 0.1}s cubic-bezier(0.22,1,0.36,1)`;
+    revealObserver.observe(el);
+});
+
+// ===== Stagger menu rows on tab switch =====
+const menuObserver = new MutationObserver(() => {
+    const activePanel = document.querySelector('.menu-panel.active');
+    if (!activePanel) return;
+    activePanel.querySelectorAll('.menu-row').forEach((row, i) => {
+        row.style.opacity = '0';
+        row.style.transform = 'translateY(8px)';
+        row.style.transition = `opacity 0.4s ${i * 0.025}s ease, transform 0.4s ${i * 0.025}s ease`;
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                row.style.opacity = '1';
+                row.style.transform = 'translateY(0)';
+            });
+        });
+    });
+});
+
+panels.forEach(panel => {
+    menuObserver.observe(panel, { attributes: true, attributeFilter: ['class'] });
+});
+
+// Trigger initial stagger for the first active panel
+document.querySelector('.menu-panel.active')?.querySelectorAll('.menu-row').forEach((row, i) => {
+    row.style.opacity = '0';
+    row.style.transform = 'translateY(8px)';
+    row.style.transition = `opacity 0.4s ${i * 0.03}s ease, transform 0.4s ${i * 0.03}s ease`;
+    setTimeout(() => {
+        row.style.opacity = '1';
+        row.style.transform = 'translateY(0)';
+    }, 100);
 });
