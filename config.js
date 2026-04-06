@@ -5,233 +5,148 @@
 const CONFIG = {
 
     // --- Identity ---
-    name: "A Casa di Ale",
-    subtitle: "Pisana",
-    type: { it: "Ristorante Romano", en: "Roman Restaurant" },
-    locationTag: { it: "Dal cuore della Pisana", en: "From the heart of Pisana" },
+    name: "Rione XIV",
+    subtitle: "Bistrot",
+    type: { it: "Bistrot Italiano", en: "Italian Bistrot" },
+    locationTag: { it: "Nel cuore di Borgo Pio, a due passi da San Pietro", en: "In the heart of Borgo Pio, steps from St. Peter's" },
     description: {
-        it: "Forno a legna, fettuccine fatte a mano e il sapore vero della cucina romana. Ogni sera, dalle 19.",
-        en: "Wood-fired oven, handmade fettuccine and the true flavor of Roman cuisine. Every evening, from 7pm."
+        it: "Cucina romana autentica, ingredienti freschi e porzioni generose. Un bistrot intimo dove ti senti a casa.",
+        en: "Authentic Roman cuisine, fresh ingredients and generous portions. An intimate bistrot where you feel at home."
     },
 
     // --- About Section ---
-    aboutHeading: { it: "Non un ristorante.<br>Una casa.", en: "Not a restaurant.<br>A home." },
+    aboutHeading: { it: "Non un locale.<br>Una famiglia.", en: "Not just a place.<br>A family." },
     aboutText: [
         {
-            it: "Qui non trovi piatti rivisitati o ingredienti che non sai pronunciare. Trovi la carbonara come la faceva nonna, le fettuccine tirate a mano la mattina, la pizza che esce dal forno a legna con i bordi neri giusti.",
-            en: "Here you won't find reinterpreted dishes or ingredients you can't pronounce. You'll find carbonara like grandma used to make, fettuccine hand-rolled each morning, pizza from the wood-fired oven with perfectly charred edges."
+            it: "Solo 18 posti, un menu che cambia con le stagioni e la passione di una famiglia che cucina per te come cucinerebbe per i propri cari. Qui ogni piatto e fatto con calma, con ingredienti scelti al mattino.",
+            en: "Just 18 seats, a menu that changes with the seasons, and the passion of a family that cooks for you like they would for their own. Here every dish is made with care, with ingredients chosen each morning."
         },
         {
-            it: "A Casa di Ale e cosi: rumorosa, generosa, sincera. Come una cena a casa di amici — solo che qui i fritti li facciamo meglio.",
-            en: "A Casa di Ale is like that: loud, generous, honest. Like dinner at a friend's house — except here the fried food is better."
+            it: "Rione XIV e il bistrot nel cuore di Roma dove ti senti a casa. A due passi da Piazza San Pietro, lontano dal caos ma vicino a tutto.",
+            en: "Rione XIV is the bistrot in the heart of Rome where you feel at home. Steps from St. Peter's Square, away from the chaos but close to everything."
         }
     ],
 
     // --- Stats (shown below about text) ---
     stats: [
-        { value: "9.0", label: "su TheFork" },
-        { value: "1900+", label: { it: "recensioni", en: "reviews" } }
+        { value: "4.8", label: "TripAdvisor" },
+        { value: "#136", label: { it: "su 11.500+ a Roma", en: "of 11,500+ in Rome" } }
     ],
 
     // --- Reviews ---
     reviews: [
-        { text: "One of the best carbonara ever eaten!", cite: "— Google Reviews" },
-        { text: "We tasted both fresh pasta and pizza, both excellent!", cite: "— Google Reviews" },
-        { text: "A beautiful place.", cite: "— Teodora V., TheFork" },
-        { text: "Great service and friendly staff, and you will pay low prices for dishes.", cite: "— TripAdvisor" },
-        { text: "I got a fabulous carbonara.", cite: "— Google Reviews" }
+        { text: "Exceptional food, very good wine list and reasonable prices.", cite: "— TripAdvisor" },
+        { text: "The homemade pasta and desserts are some of the best in Rome.", cite: "— TripAdvisor" },
+        { text: "The staff made us feel so welcome, like eating at a friend's home.", cite: "— Google Reviews" },
+        { text: "Best carbonara and cacio e pepe we had in all of Rome!", cite: "— Google Reviews" },
+        { text: "Tiny place, huge flavors. Worth every minute of the wait.", cite: "— Yelp" }
     ],
 
     // --- Marquee (scrolling text in hero) ---
-    marquee: "Carbonara · Cacio e Pepe · Amatriciana · Pizza al Forno a Legna · Suppli al Telefono · Carciofo alla Giudia · Tiramisu · Filetto de Baccala",
+    marquee: "Carbonara · Cacio e Pepe · Saltimbocca alla Romana · Melanzane alla Parmigiana · Rigatoni con le Polpette · Tiramisù · Lasagna · Bruschetta",
 
     // --- Menu ---
-    // Each category has: id, label, note (optional), groups[]
-    // Each group has: title (optional, null for no title), items[]
-    // If a category has 2+ groups, they display in two columns
     menu: [
         {
-            id: "pasta",
-            label: { it: "Pasta Fatta a Mano", en: "Handmade Pasta" },
-            note: { it: "Le nostre fettuccine sono fatte a mano ogni giorno.", en: "Our fettuccine are handmade fresh every day." },
+            id: "bruschette",
+            label: "Bruschette",
             groups: [{
                 title: null,
                 items: [
-                    { name: "A Famosa Cacio e Pepe", price: "10.90" },
-                    { name: "A'a Carbonara", price: "11.90" },
-                    { name: "All'Amatriciana", price: "12.90" },
-                    { name: "A Meno cor Guanciale", price: "11.90" },
-                    { name: "A'a Ciocia Ripassata", price: "10.90" },
-                    { name: "Arrabbiate", price: "10.90" },
-                    { name: "Cor Pesto Fatto da Noantri", price: "11.90" },
-                    { name: "Cor Ragu", price: "11.90" },
-                    { name: "Puttanesca co' Burrata", price: "12.90" },
-                    { name: "Cor Ragu de Cinghiale", price: "13.90" },
-                    { name: "Co'li Porcini", price: "13.90" }
+                    { name: "Aglio, Olio e Pepe", price: "4.50" },
+                    { name: "Pomodoro e Basilico", price: "6.00" },
+                    { name: "Mozzarella e Acciughe", price: "6.50" },
+                    { name: "Marcetto, Noci e Miele", price: "6.50" },
+                    { name: "Lardo di Colonnata", price: "6.50" },
+                    { name: "Margherita", price: "6.50" },
+                    { name: "Salmone Affumicato e Mozzarella", price: "6.50" },
+                    { name: "Prosciutto di Parma e Mozzarella", price: "6.50" },
+                    { name: "Pomodorini, Pesto e Scaglie di Parmigiano", price: "6.50" },
+                    { name: "Tonno, Olive e Cipolla", price: "6.50" },
+                    { name: "Mortadella, Stracchino e Pistacchi", price: "6.50" },
+                    { name: "Marcetto al Tartufo e Noci", price: "6.50" },
+                    { name: "Fiori di Zucca, Mozzarella e Acciughe", price: "6.50" }
                 ]
             }]
         },
         {
-            id: "pizza",
-            label: { it: "Pizza", en: "Pizza" },
-            groups: [
-                {
-                    title: { it: "Pizze Rosse", en: "Red Pizzas" },
-                    items: [
-                        { name: "Marinara", price: "5.90" },
-                        { name: "Margherita", price: "6.90" },
-                        { name: "Napoli", price: "7.90" },
-                        { name: "Wurstel", price: "7.50" },
-                        { name: "Funghi", price: "7.90" },
-                        { name: "Rucola e Pachino", price: "7.90" },
-                        { name: "Diavola", price: "8.50" },
-                        { name: "Vegetariana", price: "8.50" },
-                        { name: "Cipolla e Tonno", price: "8.90" },
-                        { name: "Funghi e Sarsiccia", price: "8.90" },
-                        { name: "Amatriciana", price: "8.90" },
-                        { name: "Prosciutto", price: "8.90" },
-                        { name: "Regina", price: "8.90" },
-                        { name: "Capricciosa", price: "9.00" }
-                    ]
-                },
-                {
-                    title: { it: "Pizze Bianche", en: "White Pizzas" },
-                    items: [
-                        { name: "Pizza Crostino", price: "7.90" },
-                        { name: "Funghi", price: "7.90" },
-                        { name: "Primavera", price: "8.50" },
-                        { name: "Provola e Speck", price: "8.50" },
-                        { name: "Zucchine e Stracchino", price: "8.50" },
-                        { name: "Carbonara", price: "8.90" },
-                        { name: "Funghi e Sarsiccia", price: "8.90" },
-                        { name: "Patate e Sarsiccia", price: "8.90" },
-                        { name: "Cicoria e Sarsiccia", price: "8.90" },
-                        { name: "Fiori di Zucca", price: "8.90" },
-                        { name: "Bufala e Pachino", price: "8.90" },
-                        { name: "Patate, Provola e Guanciale", price: "8.90" },
-                        { name: "Quattro Formaggi", price: "8.90" },
-                        { name: "Zucchine, Provola e Speck", price: "9.90" }
-                    ]
-                },
-                {
-                    title: { it: "So' Speciali", en: "Specials" },
-                    items: [
-                        { name: "Parmiggiana", price: "9.90" },
-                        { name: "Burrata e Mortadella", price: "10.90" },
-                        { name: "Salmone", price: "11.90" }
-                    ]
-                }
-            ]
-        },
-        {
             id: "antipasti",
-            label: { it: "Antipasti & Fritti", en: "Starters & Fried" },
+            label: { it: "Antipasti", en: "Starters" },
             groups: [
                 {
-                    title: "Bruschette",
+                    title: { it: "Taglieri (2 pers.)", en: "Boards (2 pers.)" },
                     items: [
-                        { name: "Bianca", price: "2.00" },
-                        { name: "Pomodoro e Rughetta", price: "2.90" },
-                        { name: "Cor Prosciutto", price: "4.50" },
-                        { name: "Burrata e Alici", price: "4.90" },
-                        { name: "Salmone e Rucola", price: "4.90" },
-                        { name: "Full Misto x2", price: "12.90" }
+                        { name: "Selezione di Salumi", price: "16.00" },
+                        { name: "Tagliere di Formaggi con Miele e Composte", price: "16.00" },
+                        { name: "Misto Salumi e Formaggi con Miele e Composte", price: "22.00" }
                     ]
                 },
                 {
-                    title: { it: "Taglieri", en: "Boards" },
+                    title: { it: "Antipasti", en: "Appetizers" },
                     items: [
-                        { name: "Fornarina Pizza Pane", price: "4.00" },
-                        { name: "Parmigianina con Bufala", price: "9.90" },
-                        { name: "Caciottaro", price: "10.90" },
-                        { name: "Caprese", price: "10.90" },
-                        { name: "Contadina", price: "10.96" },
-                        { name: "Bresaola Rucola e Grana", price: "11.90" },
-                        { name: "Gran Pizzicarolo x2/3", price: "17.90" }
-                    ]
-                },
-                {
-                    title: { it: "Fritti Fatti 'Ncasa", en: "House-Made Fried" },
-                    items: [
-                        { name: "Suppli al Telefono", price: "2.50" },
-                        { name: "Suppli Gricia", price: "2.90" },
-                        { name: "'N Par de Crocchette", price: "3.50" },
-                        { name: "Fiore de Zucca Fresco", price: "3.50" },
-                        { name: "Zucchine a Fiammifero", price: "4.90" },
-                        { name: "Er Vero Filetto de Baccala", price: "4.90" },
-                        { name: "Spicchietti de Carciofi", price: "4.90" },
-                        { name: "Carciofo a'a Giudia", price: "6.90" },
-                        { name: "Marito & Moglie", price: "7.90" },
-                        { name: "Sfilaccio di Pollo", price: "8.90" },
-                        { name: "Gran Fritto Mano x2", price: "12.90" }
+                        { name: "Caprese", price: "10.00" },
+                        { name: "Bresaola, Rucola e Scaglie di Parmigiano", price: "12.00" },
+                        { name: "Prosciutto e Mozzarella", price: "11.00" },
+                        { name: "Carpaccio di Salmone, Rucola e Avocado", price: "13.00" },
+                        { name: "Mortadella, Rucola, Parmigiano e Crema di Balsamico", price: "10.00" },
+                        { name: "Cestino di Pane", price: "2.00" }
                     ]
                 }
             ]
         },
         {
-            id: "griglia",
-            label: { it: "Griglia", en: "Grill" },
-            groups: [
-                {
-                    title: { it: "La Griglia", en: "The Grill" },
-                    items: [
-                        { name: "Petto de Pollo", price: "11.90" },
-                        { name: "Bistecca de Pollo", price: "12.90" },
-                        { name: "Cotoletta Mpanata", price: "12.90" },
-                        { name: "Arrosticini co'e Patate", price: "12.90" },
-                        { name: "Bistecca di Maiale", price: "13.90" },
-                        { name: "Bistecca de Manzo", price: "22.90" },
-                        { name: "Tajata de Manzo", price: "23.90" },
-                        { name: "Filetto de Manzo", price: "24.90" },
-                        { name: "Bistecca de Black Angus", price: "26.90" },
-                        { name: "Grigliata Mista x2", price: "33.90" }
-                    ]
-                },
-                {
-                    title: { it: "Insalate & Verdure", en: "Salads & Vegetables" },
-                    items: [
-                        { name: "Insalata", price: "4.90" },
-                        { name: "Cicoria", price: "4.90" },
-                        { name: "Misto de Verdure", price: "4.90" },
-                        { name: "Patate al Forno", price: "5.00" },
-                        { name: "Insalatona Bufala e Tonno", price: "9.90" },
-                        { name: "Insalatona cor Pollo", price: "10.90" }
-                    ]
-                }
-            ]
+            id: "pasta",
+            label: "Pasta",
+            groups: [{
+                title: null,
+                items: [
+                    { name: "Fettuccine Rione XIV", price: "15.00" },
+                    { name: "Rigatoni all'Amatriciana", price: "14.00" },
+                    { name: "Rigatoni con Polpette al Sugo", price: "15.00" },
+                    { name: "Lasagna", price: "14.00" },
+                    { name: "Tonnarelli Cacio e Pepe", price: "14.00" },
+                    { name: "Tonnarelli alla Carbonara", price: "14.00" },
+                    { name: "Tonnarelli alla Gricia", price: "14.00" },
+                    { name: "Fettuccine ai Funghi Porcini", price: "14.00" },
+                    { name: "Ravioli Ricotta e Spinaci Burro e Salvia", price: "14.00" },
+                    { name: "Ravioli Ricotta e Spinaci Pomodoro e Basilico", price: "14.00" },
+                    { name: "Gnocchi al Ragu Bolognese", price: "14.00" },
+                    { name: "Fettuccine al Ragu Bolognese", price: "14.00" },
+                    { name: "Tonnarelli Pomodoro e Basilico", price: "11.00" }
+                ]
+            }]
         },
         {
-            id: "panini",
-            label: { it: "Panini & Fornarine", en: "Sandwiches" },
+            id: "secondi",
+            label: { it: "Secondi", en: "Main Courses" },
             groups: [
                 {
-                    title: "Er Paninaro",
+                    title: { it: "Piatti Principali", en: "Main Dishes" },
                     items: [
-                        { name: "Er Classico", price: "10.90" },
-                        { name: "'Ammericano", price: "11.90" },
-                        { name: "'Ammericano a Roma", price: "12.90" },
-                        { name: "Er Vegano", price: "9.90" },
-                        { name: "Cor Sarmone", price: "11.90" },
-                        { name: "Co 'a Sarsiccia", price: "9.90" }
+                        { name: "Melanzane alla Parmigiana", price: "14.00" },
+                        { name: "Polpette al Sugo", price: "15.00" },
+                        { name: "Spiedini di Pollo con Patatine Fritte", price: "14.00" },
+                        { name: "Saltimbocca alla Romana", price: "15.00" },
+                        { name: "Tagliata di Manzo con Rucola, Parmigiano e Balsamico", price: "15.00" },
+                        { name: "Petto di Pollo con Insalata Mista", price: "13.00" },
+                        { name: "Scaloppina al Limone o al Vino", price: "14.00" }
                     ]
                 },
                 {
-                    title: "Fornarine",
+                    title: { it: "Contorni", en: "Sides" },
                     items: [
-                        { name: "Mortazza", price: "8.50" },
-                        { name: "Bufala e Prosciutto", price: "9.90" },
-                        { name: "Prosciutto", price: "8.90" },
-                        { name: "Verdure", price: "8.50" }
+                        { name: "Cicoria Ripassata", price: "6.00" },
+                        { name: "Fagioli all'Uccelletto", price: "7.00" },
+                        { name: "Insalata Mista", price: "6.00" }
                     ]
                 },
                 {
-                    title: "Crostini & Calzoni",
+                    title: { it: "Insalatone nel Cestino di Pane", en: "Salads in a Crispy Bread Bowl" },
                     items: [
-                        { name: "Crostino co l'Alici", price: "7.90" },
-                        { name: "Crostino der Cardinale", price: "9.90" },
-                        { name: "Crostino cor Sarmone", price: "11.90" },
-                        { name: "Calzone Classico", price: "9.90" },
-                        { name: "Calzone Vegetariano", price: "9.90" }
+                        { name: "Pollo, Pomodorini, Parmigiano, Lattuga e Ranch", price: "12.00" },
+                        { name: "Tonno, Lattuga, Pomodorini, Olive e Salsa Yogurt", price: "12.00" },
+                        { name: "Carpaccio di Salmone, Avocado, Lattuga e Salsa Yogurt", price: "12.00" },
+                        { name: "Bacon, Noci, Mela, Lattuga e Salsa Miele e Senape", price: "12.00" }
                     ]
                 }
             ]
@@ -242,13 +157,13 @@ const CONFIG = {
             groups: [{
                 title: null,
                 items: [
-                    { name: "Tiramisu Classico", price: "4.50" },
-                    { name: "Panna Cotta", price: "4.50" },
-                    { name: "Cheesecake", price: "5.00" },
-                    { name: "Tortino al Cioccolato", price: "5.00" },
-                    { name: "Dolce del Giorno", price: "6.00" },
-                    { name: "Gelato Artigianale", price: "6.00" },
-                    { name: "Zoccolette co'a Nutella", price: "7.50" }
+                    { name: "Tiramisù", price: "7.00" },
+                    { name: "Cheesecake Fragola, Cioccolato o Pistacchio", price: "7.00" },
+                    { name: "Torta Frangipane al Pistacchio e Marmellata di Lamponi", price: "7.00" },
+                    { name: "Brownie al Cioccolato con Gelato alla Panna", price: "7.00" },
+                    { name: "Soufflé al Cioccolato", price: "7.00" },
+                    { name: "Tartufo Nero / Bianco / Pistacchio", price: "5.00" },
+                    { name: "Coppa Gelato", price: "5.00" }
                 ]
             }]
         },
@@ -257,43 +172,30 @@ const CONFIG = {
             label: { it: "Bevande", en: "Drinks" },
             groups: [
                 {
-                    title: { it: "Birre in Bottiglia", en: "Bottled Beer" },
+                    title: { it: "Acqua e Bibite", en: "Water & Soft Drinks" },
                     items: [
-                        { name: "Peroni 33cl", price: "3.00" },
-                        { name: "Peroni 66cl", price: "4.00" },
-                        { name: "Moretti 66cl", price: "4.50" },
-                        { name: "Nastro Azzurro 66cl", price: "4.50" },
-                        { name: "Tuborg 66cl", price: "4.50" },
-                        { name: "Poretti 3 Luppoli", price: "4.50" },
-                        { name: "Lupa 33cl", price: "6.00" },
-                        { name: "Bulla 33cl", price: "6.00" },
-                        { name: "Tre Scrocchi 33cl", price: "6.00" }
+                        { name: "Acqua Naturale / Frizzante 75cl", price: "3.00" },
+                        { name: "Acqua Naturale / Frizzante 50cl", price: "2.00" },
+                        { name: "Coca Cola / Coca Zero / Fanta 33cl", price: "3.00" },
+                        { name: "Succo d'Arancia Yoga 20cl", price: "3.00" },
+                        { name: "Kinley Lemon / Tonica 20cl", price: "3.00" },
+                        { name: "Limonata San Pellegrino 20cl", price: "3.00" },
+                        { name: "Thé San Benedetto Limone / Pesca 50cl", price: "3.00" }
                     ]
                 },
                 {
-                    title: { it: "Birre alla Spina", en: "Draft Beer" },
+                    title: { it: "Birre 33cl", en: "Beer 33cl" },
                     items: [
-                        { name: "Tuborg 5% 0.4l", price: "6.00" },
-                        { name: "Tuborg American IPA 5.9% 0.4l", price: "6.00" },
-                        { name: "Tuborg Rossa 7% 0.4l", price: "6.00" }
+                        { name: "Peroni / Nastro Azzurro / Ichnusa / Menabrea", price: "4.00" },
+                        { name: "Menabrea Strong / Menabrea Red / Ichnusa Non Filtrata", price: "4.50" }
                     ]
                 },
                 {
-                    title: { it: "Acqua & Bibite", en: "Water & Soft Drinks" },
+                    title: { it: "Amari e Liquori", en: "Liqueurs & Spirits" },
                     items: [
-                        { name: "Caffe Espresso", price: "1.50" },
-                        { name: "Acqua Liscia / Frizzante 0.75l", price: "2.00" },
-                        { name: "Coca Cola / Coca Zero / Sprite", price: "3.00" },
-                        { name: "Pepsi 1l", price: "5.00" }
-                    ]
-                },
-                {
-                    title: { it: "Amari & Digestivi", en: "Digestifs" },
-                    items: [
-                        { name: "Amari", price: "4.00" },
-                        { name: "Limoncello", price: "4.00" },
-                        { name: "Grappa Bianca", price: "4.00" },
-                        { name: "Grappa Barrique", price: "4.00" }
+                        { name: "Amaro del Capo / Montenegro / Fernet / Jagermeister / Limoncello / Sambuca", price: "3.50" },
+                        { name: "Passito / Grappa / Zibibbo / Vodka / Amaretto Disaronno", price: "4.00" },
+                        { name: "Rum / Whisky", price: "5.00" }
                     ]
                 }
             ]
@@ -302,23 +204,41 @@ const CONFIG = {
 
     // --- Contact ---
     contact: {
-        address: "Via della Pisana, 325<br>00166 Roma RM",
-        addressShort: "Via della Pisana 325, Roma",
-        phone: { number: "+390687608964", display: "06 8760 8964" },
-        hours: { it: "Tutti i giorni, 19:00 — 00:00", en: "Daily, 7:00 PM — Midnight" },
+        address: "Borgo Pio, 21<br>00193 Roma RM",
+        addressShort: "Borgo Pio 21, Roma",
+        phone: { number: "+390645682897", display: "06 4568 2897" },
+        hours: {
+            it: "Mar — Gio 19:30 — 23:00 · Ven 12:30 — 15:00 & 19:30 — 23:00 · Sab 12:00 — 15:00 & 19:30 — 23:00 · Dom 12:00 — 15:00 · Lun chiuso",
+            en: "Tue — Thu 7:30 — 11 PM · Fri 12:30 — 3 PM & 7:30 — 11 PM · Sat 12 — 3 PM & 7:30 — 11 PM · Sun 12 — 3 PM · Mon closed"
+        },
         payments: "Visa, Mastercard, Bancomat",
         wifi: { it: "Gratuito", en: "Free" },
         accessibility: { it: "Accesso disabili", en: "Wheelchair accessible" },
-        mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.5!2d12.410689!3d41.8738887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1325f57bdd36dafd%3A0x28971e8e81665b7e!2sA%20Casa%20di%20Ale%20-%20Pisana!5e0!3m2!1sit!2sit!4v1",
+        mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.5!2d12.4280503!3d41.903661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f60676df93375%3A0x6094410df133e8ce!2sRione%20XIV%20Bistrot!5e0!3m2!1sit!2sit!4v1",
         links: [
-            { label: "Instagram", url: "https://www.instagram.com/_acasadialepisanapreneste/" },
-            { label: "TheFork", url: "https://www.thefork.it/ristorante/a-casa-di-ale-pisana-r524429" }
+            { label: "Instagram", url: "https://www.instagram.com/rione_xiv/" },
+            { label: "Facebook", url: "https://www.facebook.com/RIONEXIV/" },
+            { label: "TripAdvisor", url: "https://www.tripadvisor.com/Restaurant_Review-g187791-d12459745-Reviews-RIONE_XIV_Bistrot-Rome_Lazio.html" }
         ]
     },
 
     // --- Theme (CSS variable overrides) ---
+    // Any CSS variable from style.css can be overridden here.
+    // Colors:
+    //   --cream          Page background                 (default: #F4EDE4)
+    //   --cream-dark     Subtle background accents        (default: #E8DED2)
+    //   --ink            Main text color                  (default: #1A1612)
+    //   --ink-light      Secondary text                   (default: #3D352C)
+    //   --ink-muted      Muted labels & captions          (default: #8A7E72)
+    //   --terracotta     Primary accent (links, stats)    (default: #B8522A)
+    //   --terracotta-light  Lighter accent variant        (default: #D4724A)
+    //   --olive          Secondary accent                 (default: #5C6B4A)
+    // Fonts (include the Google Fonts link in index.html if changing):
+    //   --font-display   Headings & titles                (default: 'Cormorant Garamond', serif)
+    //   --font-body      Body text & UI                   (default: 'DM Sans', sans-serif)
+    //   --font-hand      Handwritten accents              (default: 'Caveat', cursive)
     theme: {
-        "--terracotta": "#B8522A",
-        "--olive": "#5C6B4A"
+        "--terracotta": "#8B4513",
+        "--olive": "#2F4F4F"
     }
 };
