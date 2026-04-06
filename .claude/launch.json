@@ -2,9 +2,9 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "rione-xiv",
+      "name": "casa-di-ale",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-c", "from http.server import HTTPServer, SimpleHTTPRequestHandler; \nclass H(SimpleHTTPRequestHandler):\n    def end_headers(self):\n        self.send_header('Cache-Control','no-store')\n        super().end_headers()\nHTTPServer(('',8080),H).serve_forever()"],
+      "runtimeArgs": ["-m", "http.server", "8080"],
       "port": 8080
     }
   ]
